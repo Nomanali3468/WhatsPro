@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    android:title="@string/title_import_export">    
+
+    <Preference
+        app:key="pref_export_now"
+        app:title="@string/export_now_title"
+        app:summary="@string/export_now_summary" 
+        app:iconSpaceReserved="true"
+        android:icon="@drawable/wz_export" />
+
+    <rikka.material.preference.MaterialSwitchPreference
+        app:key="pref_import_toggle"
+        app:title="@string/enable_import_title"
+        app:summary="@string/enable_import_summary"
+        app:defaultValue="false"
+        app:persistent="true"
+        app:iconSpaceReserved="true"
+        android:icon="@drawable/wz_import" />
+
+    <PreferenceCategory
+        app:key="pref_exports_cat"
+        app:title="@string/exports_list_title" />
+</PreferenceScreen>

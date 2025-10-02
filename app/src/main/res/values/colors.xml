@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="wa_green">#25D366</color>
+    <color name="wa_green_dark">#008F73</color>
+
+    <color name="md_theme_light_primary">@color/wa_green</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#BFF2E6</color>
+    <color name="md_theme_light_onPrimaryContainer">#00382B</color>
+
+    <color name="md_theme_light_secondary">#4F5B62</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_surface">#FFFFFF</color>
+    <color name="md_theme_light_onSurface">#1E1E1E</color>
+    <color name="md_theme_light_surfaceVariant">#F2F4F5</color>
+    <color name="md_theme_light_outline">#C8CDD0</color>
+
+    <color name="md_theme_light_error">#B3261E</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+
+    <color name="ripple_light">#1F000000</color>
+    <color name="primary_background">#FFFFFF</color>
+
+    <color name="material_state_green">#2E7D32</color>
+    <color name="material_state_yellow">#F9A825</color>
+    <color name="material_state_red">#C62828</color>
+
+    <color name="ic_launcher_background">#128C7E</color>
+
+</resources>

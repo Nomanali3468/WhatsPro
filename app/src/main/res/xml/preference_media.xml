@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:title="@string/title_media">
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/title_image">
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="imagequality"
+            app:summary="@string/imagequality_sum"
+            app:title="@string/imagequality"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_hd" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/download_title">
+
+        <com.wizdom13.boostify.preference.FileSelectPreference
+            android:defaultValue="/sdcard/Download"
+            app:directory="true"
+            app:key="download_local"
+            app:title="@string/local_download"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_download" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="downloadstatus"
+            app:summary="@string/statusdowload_sum"
+            app:title="@string/statusdowload"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_status_download"/>
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="downloadviewonce"
+            app:summary="@string/downloadviewonce_sum"
+            app:title="@string/downloadviewonce"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_view_once"/>
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/title_video">
+
+        <com.wizdom13.boostify.preference.FloatSeekBarPreference
+            android:defaultValue="60"
+            app:key="video_limit_size"
+            app:maxValue="120"
+            app:minValue="30"
+            app:title="@string/increase_video_size_limit"
+            app:valueSpacing="10"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_video_size"/>
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="videoquality"
+            app:summary="@string/videoquality_sum"
+            app:title="@string/videoquality"
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_hd_default"/>
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:dependency="videoquality"
+            app:key="video_real_resolution"
+            app:summary="@string/send_video_in_real_resolution_sum"
+            app:title="@string/send_video_in_real_resolution"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_real_resolution"/>
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:dependency="videoquality"
+            app:key="video_maxfps"
+            app:summary="@string/send_video_in_60fps_sum"
+            app:title="@string/send_video_in_60fps"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_video_fps"/>
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/title_audio">
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="disable_sensor_proximity"
+            app:summary="@string/disable_the_proximity_sensor_sum"
+            app:title="@string/disable_the_proximity_sensor"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_sensor"/>
+
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="proximity_audios"
+            app:summary="@string/disable_audio_sensor_sum"
+            app:title="@string/disable_audio_sensor"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_switch"/>
+
+        <ListPreference
+            android:defaultValue="0"
+            android:entries="@array/audio_type_buttons"
+            android:entryValues="@array/audio_type_values"
+            android:summary="@string/send_audio_as_voice_audio_note_sum"
+            app:key="audio_type"
+            app:title="@string/send_audio_as_voice_audio_note"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_audio"/>
+
+        <com.wizdom13.boostify.preference.FloatSeekBarPreference
+            android:defaultValue="2"
+            app:key="voicenote_speed"
+            app:maxValue="5"
+            app:minValue="0.1"
+            app:title="@string/voice_note_speed"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_note"/>
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="audio_transcription"
+            app:summary="@string/audio_transcription_sum"
+            app:title="@string/audio_transcription"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_transcription"/>
+
+        <rikka.material.preference.MaterialSwitchPreference
+            android:dependency="audio_transcription"
+            app:key="assemblyai"
+            app:summary="@string/assemblyai_sum"
+            app:title="@string/assemblyai"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_ai"/>
+
+        <EditTextPreference
+            android:dependency="assemblyai"
+            app:key="assemblyai_key"
+            app:summary="@string/assemblyai_key_sum"
+            app:title="@string/assemblyai_key"
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_key" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/other">
+
+        <rikka.material.preference.MaterialSwitchPreference
+            android:defaultValue="true"
+            app:key="media_preview"
+            app:summary="@string/enable_media_preview_sum"
+            app:title="@string/enable_media_preview" 
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_media_preview"/>
+
+    </PreferenceCategory>
+
+
+</PreferenceScreen>

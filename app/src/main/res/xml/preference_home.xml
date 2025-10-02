@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen 
+        xmlns:android="http://schemas.android.com/apk/res/android" 
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:title="@string/home_screen">
+        
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/home_screen">
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:defaultValue="true"
+            app:key="buttonaction"
+            app:summary="@string/show_menu_buttons_as_icons_sum"
+            app:title="@string/show_menu_buttons_as_icons"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_apps_2_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="shownamehome"
+            app:summary="@string/showname_sum"
+            app:title="@string/showname"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_badge_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="showbiohome"
+            app:summary="@string/showbio_sum"
+            app:title="@string/showbio"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_user_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="show_dndmode"
+            app:summary="@string/show_dnd_button_sum"
+            app:title="@string/show_dnd_button"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_notification_off_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:defaultValue="true"
+            app:key="newchat"
+            app:summary="@string/enable_new_chat_button_sum"
+            app:title="@string/enable_new_chat_button"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_add_circle_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:defaultValue="true"
+            app:key="restartbutton"
+            app:summary="@string/enable_restart_button_sum"
+            app:title="@string/enable_restart_button"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_restart_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:defaultValue="true"
+            app:key="open_boostify"
+            app:summary="@string/enable_boostify_button_sum"
+            app:title="@string/enable_boostify_button"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_flashlight_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="separategroups"
+            app:summary="@string/separate_groups_sum"
+            app:title="@string/separate_groups"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_group_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="filtergroups"
+            app:summary="@string/new_ui_group_filter_sum"
+            app:title="@string/new_ui_group_filter"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_filter_3_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="dotonline"
+            app:summary="@string/show_online_dot_in_conversation_list_sum"
+            app:title="@string/show_online_dot_in_conversation_list"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_record_circle_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="showonlinetext"
+            app:summary="@string/show_online_last_seen_in_conversation_list_sum"
+            app:title="@string/show_online_last_seen_in_conversation_list"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_time_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="filterseen"
+            app:summary="@string/enable_filter_chats_sum"
+            app:title="@string/enable_filter_chats"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_filter_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="metaai"
+            app:summary="@string/disable_metaai_sum"
+            app:title="@string/disable_metaai"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_robot_line" />
+
+        <ListPreference
+            app:entries="@array/chatfilter_buttons"
+            app:entryValues="@array/chatfilter_values"
+            app:key="chatfilter"
+            app:dependency="metaai"
+            app:summary="@string/novofiltro_sum"
+            app:title="@string/novofiltro"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_filter_3_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="disable_profile_status"
+            app:summary="@string/disable_status_in_the_profile_photo_sum"
+            app:title="@string/disable_status_in_the_profile_photo"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_eye_off_line" />
+
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

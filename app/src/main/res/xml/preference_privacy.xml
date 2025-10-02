@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+                xmlns:app="http://schemas.android.com/apk/res-auto"
+                android:title="@string/title_privacy">
+
+    <PreferenceCategory app:title="@string/home_screen">
+
+        <ListPreference
+            android:defaultValue="0"
+            android:entries="@array/archive_entries"
+            android:entryValues="@array/archive_values"
+            app:key="typearchive"
+            app:summary="@string/hide_archived_chat_sum"
+            app:title="@string/hide_archived_chat"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_archive_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:defaultValue="true"
+            app:key="show_freezeLastSeen"
+            app:summary="@string/show_freezeLastSeen_sum"
+            app:title="@string/show_freezeLastSeen_button"  
+            app:iconSpaceReserved="true" android:icon="@drawable/ri_time_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:defaultValue="true"
+            app:key="ghostmode"
+            app:summary="@string/ghost_mode_sum"
+            app:title="@string/ghost_mode_title"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_ghost_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="always_online"
+            app:summary="@string/always_online_sum"
+            app:title="@string/always_online"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_wifi_line" />
+
+    </PreferenceCategory>
+
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/conversation">
+
+        <ListPreference
+            app:entries="@array/antirevoke_entries"
+            app:entryValues="@array/antirevoke_values"
+            app:iconSpaceReserved="true"
+            app:key="antirevoke"
+            app:summary="@string/antirevoke_sum"
+            app:title="@string/antirevoke"  
+            android:icon="@drawable/ri_history_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="antieditmessages"
+            app:summary="@string/show_edited_message_history_sum"
+            app:title="@string/show_edited_message_history"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_file_shield_2_line" />            
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="antidisappearing"
+            app:summary="@string/antidisappearing_sum"
+            app:title="@string/antidisappearing"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_timer_line" />           
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="broadcast_tag"
+            app:summary="@string/show_chat_broadcast_icon_sum"
+            app:title="@string/show_chat_broadcast_icon"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_megaphone_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="hidetag"
+            app:summary="@string/hidetag_sum"
+            app:title="@string/hidetag"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_forward" />            
+
+        <ListPreference
+            app:defaultValue="0"
+            app:entries="@array/custom_privacy_entries"
+            app:entryValues="@array/custom_privacy_values"
+            app:key="custom_privacy_type"
+            app:summary="@string/custom_privacy_per_contact_sum"
+            app:title="@string/custom_privacy_per_contact"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_shield_user_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="freezelastseen"
+            app:summary="@string/freezelastseen_sum"
+            app:title="@string/freezelastseen"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_time_line" />
+
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="hideread"
+            app:summary="@string/hideread_sum"
+            app:title="@string/hideread"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_double_check" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="hide_seen_view"
+            app:dependency="hideread"
+            app:summary="@string/view_seen_tick_sum"
+            app:title="@string/view_seen_tick"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_hide_read" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="hideread_group"
+            app:summary="@string/hideread_group_sum"
+            app:title="@string/hideread_group"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_hide_read_group"/>            
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="blueonreply"
+            app:summary="@string/blueonreply_sum"
+            app:title="@string/blueonreply"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_double_check"/>
+
+        <ListPreference
+            app:entries="@array/seentick_buttons"
+            app:entryValues="@array/seentick_values"
+            app:key="seentick"
+            app:summary="@string/show_button_to_send_blue_tick_sum"
+            app:title="@string/show_button_to_send_blue_tick"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_double_check" />            
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="hidereceipt"
+            app:summary="@string/hidereceipt_sum"
+            app:title="@string/hidereceipt"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_check"/>
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="ghostmode_t"
+            app:summary="@string/ghostmode_sum"
+            app:title="@string/ghostmode"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_edit"/>
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="ghostmode_r"
+            app:summary="@string/ghostmode_sum_r"
+            app:title="@string/ghostmode_r"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_record"/>
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="hideonceseen"
+            app:summary="@string/hide_once_view_seen_sum"
+            app:title="@string/hide_once_view_seen"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_eye_closed"/>
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="hideaudioseen"
+            app:summary="@string/hide_audio_seen_sum"
+            app:title="@string/hide_audio_seen"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_mute"/>
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="viewonce"
+            app:summary="@string/viewonce_sum"
+            app:title="@string/viewonce"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_infinity"/>
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/status">
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="hidestatusview"
+            app:summary="@string/hidestatusview_sum"
+            app:title="@string/hidestatusview"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/eye_disabled"/>
+
+        <ListPreference
+            app:entries="@array/antirevoke_entries"
+            app:entryValues="@array/antirevoke_values"
+            app:iconSpaceReserved="true"
+            app:key="antirevokestatus"
+            app:summary="@string/antirevokestatus_sum"
+            app:title="@string/antirevokestatus"  
+            android:icon="@drawable/ri_history_line" /> 
+                       
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/calls">
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="call_info"
+            app:summary="@string/additional_call_information_sum"
+            app:title="@string/additional_call_information"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_information_line" />
+
+        <ListPreference
+            app:entries="@array/call_blocker_buttons"
+            app:entryValues="@array/call_blocker_values"
+            app:key="call_privacy"
+            app:summary="@string/call_blocker_sum"
+            app:title="@string/call_blocker"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_shield_keyhole_line" />
+
+        <ListPreference
+            app:entries="@array/call_type_buttons"
+            app:entryValues="@array/call_type_values"
+            app:key="call_type"
+            app:summary="@string/call_blocking_type_sum"
+            app:title="@string/call_blocking_type"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_phone_settings_line" />
+
+        <com.wizdom13.boostify.preference.ContactPickerPreference
+            android:key="call_block_contacts"
+            android:title="@string/contact_block_list"
+            app:summaryOff="@string/no_contacts_selected"
+            app:summaryOn="@string/contact_were_selected"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_user_unfollow_line" />
+
+        <com.wizdom13.boostify.preference.ContactPickerPreference
+            android:key="call_white_contacts"
+            android:title="@string/contact_white_list"
+            app:summaryOff="@string/no_contacts_selected"
+            app:summaryOn="@string/contact_were_selected"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_user_follow_line" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/prefs_category_security">
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="link_safety_enabled"
+            app:summary="@string/link_safety_sum"
+            app:title="@string/link_safety"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_shield_check_line" />
+
+        <ListPreference
+            android:key="link_safety_ui_mode"
+            android:title="Link safety screen location"
+            android:summary="%s"
+            android:defaultValue="wa_dialog"
+            android:entries="@array/link_safety_ui_entries"
+            android:entryValues="@array/link_safety_ui_values"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_layout_4_line" />  
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:dependency="link_safety_enabled"
+            app:key="link_safety_silent_mode"
+            app:summary="@string/link_safety_silent_sum"
+            app:title="@string/link_safety_silent"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_notification_off_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:dependency="link_safety_enabled"
+            app:key="link_safety_strip_utm"
+            app:summary="@string/link_safety_strip_utm_sum"
+            app:title="@string/link_safety_strip_utm"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_link_unlink" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:dependency="link_safety_enabled"
+            app:key="link_safety_warn_shortlinks"
+            app:summary="@string/link_safety_warn_shortlinks_sum"
+            app:title="@string/link_safety_warn_shortlinks"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_alert_line" />
+
+        <EditTextPreference
+            app:dependency="link_safety_enabled"
+            app:key="link_safety_blocklist"
+            app:useSimpleSummaryProvider="true"
+            app:summary="@string/link_safety_blocklist_sum"
+            app:title="@string/link_safety_blocklist"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_forbid_line" />
+
+        <EditTextPreference
+            app:dependency="link_safety_enabled"
+            app:key="link_safety_allowlist"
+            app:useSimpleSummaryProvider="true"
+            app:summary="@string/link_safety_allowlist_sum"
+            app:title="@string/link_safety_allowlist"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_checkbox_circle_line" />
+
+        <EditTextPreference
+            app:dependency="link_safety_enabled"
+            app:key="link_safety_shortlinks_list"
+            app:useSimpleSummaryProvider="true"
+            app:summary="@string/link_safety_shortlinks_list_sum"
+            app:title="@string/link_safety_shortlinks_list"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/ri_links_line" />    
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- ON + enabled (20% WA green) -->
+    <item android:state_checked="true" android:state_enabled="true" android:color="#3300A884"/>
+    <!-- ON + disabled -->
+    <item android:state_checked="true" android:state_enabled="false" android:color="#33008F73"/>
+    <!-- OFF + disabled -->
+    <item android:state_enabled="false" android:color="#1F90A4AE"/>
+    <!-- OFF default -->
+    <item android:color="#1F90A4AE"/>
+</selector>

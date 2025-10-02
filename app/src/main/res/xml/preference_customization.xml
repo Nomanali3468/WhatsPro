@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+                xmlns:app="http://schemas.android.com/apk/res-auto"
+                android:title="@string/title_customization">
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/general">
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="changecolor"
+            app:summary="@string/colors_customization_sum"
+            app:title="@string/colors_customization"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_color_customize"/>
+
+        <com.jaredrummler.android.colorpicker.ColorPreferenceCompat
+            app:cpv_showAlphaSlider="true"
+            app:dependency="changecolor"
+            app:key="primary_color"
+            app:summary="@string/default_color"
+            app:title="@string/primary_color"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_p_color" />
+
+        <com.jaredrummler.android.colorpicker.ColorPreferenceCompat
+            app:cpv_showAlphaSlider="true"
+            app:dependency="changecolor"
+            app:key="background_color"
+            app:summary="@string/default_color"
+            app:title="@string/background_color"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_b_color" />
+
+        <com.jaredrummler.android.colorpicker.ColorPreferenceCompat
+            app:cpv_showAlphaSlider="true"
+            app:dependency="changecolor"
+            app:key="text_color"
+            app:summary="@string/default_color"
+            app:title="@string/text_color"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_text_color" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="wallpaper"
+            app:summary="@string/wallpaper_in_home_screen_sum"
+            app:title="@string/wallpaper_in_home_screen"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_wallpaper"/>
+
+        <com.wizdom13.boostify.preference.FileSelectPreference
+            android:entryValues="@array/image_picker"
+            android:summary="@string/wallpaper_not_selected"
+            app:dependency="wallpaper"
+            app:key="wallpaper_file"
+            app:title="@string/select_wallpaper"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_wallpaper_select"/>
+
+        <SeekBarPreference
+            android:defaultValue="60"
+            android:max="100"
+            app:dependency="wallpaper"
+            app:key="wallpaper_alpha"
+            app:min="0"
+            app:showSeekBarValue="true"
+            app:title="@string/wallpaper_transparency"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_wallpapper_trasparency"/>
+
+        <SeekBarPreference
+            android:defaultValue="75"
+            android:max="100"
+            app:dependency="wallpaper"
+            app:key="wallpaper_alpha_toolbar"
+            app:min="0"
+            app:showSeekBarValue="true"
+            app:title="@string/toolbar_transparency"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_toolbar_transparency"/>
+
+        <SeekBarPreference
+            android:defaultValue="15"
+            android:max="100"
+            app:dependency="wallpaper"
+            app:key="wallpaper_alpha_navigation"
+            app:min="0"
+            app:showSeekBarValue="true"
+            app:title="@string/navigation_transparency"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_navigation_transparency"/>
+
+        <MultiSelectListPreference
+            app:entries="@array/tabshide_contents"
+            app:entryValues="@array/tabshide_values"
+            app:key="hidetabs"
+            app:summary="@string/hide_tabs_on_home_sum"
+            app:title="@string/hide_tabs_on_home"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_tab_hide"/>
+
+        <rikka.material.preference.MaterialSwitchPreference
+            android:defaultValue="true"
+            android:summary="@string/custom_filters_sum"
+            app:key="custom_filters"
+            app:title="@string/custom_appearance"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_custom"/>
+
+        <EditTextPreference
+            android:summary="@string/filter_items_by_id_sum"
+            app:dependency="custom_filters"
+            app:key="filter_items"
+            app:title="@string/filter_items_by_id"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_filter_item"/>
+
+        <EditTextPreference
+            android:summary="@string/custom_theme_css_sum"
+            app:dependency="custom_filters"
+            app:key="css_theme"
+            app:title="@string/custom_theme_css"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_css"/>
+
+        <EditTextPreference
+            android:summary="@string/change_default_dpi_sum"
+            app:defaultValue="0"
+            app:dependency="custom_filters"
+            app:key="change_dpi"
+            app:title="@string/change_default_dpi"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_dpi"/>
+
+        <com.wizdom13.boostify.preference.ThemePreference
+            android:key="folder_theme"
+            app:dependency="custom_filters"
+            android:summary="@string/manage_theme_sum"
+            android:title="@string/theme_manager"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_theme_manager"/>
+
+        <ListPreference
+            android:entries="@array/animations_names"
+            app:defaultValue="default"
+            app:entryValues="@array/animations_values"
+            app:key="animation_list"
+            app:summary="@string/list_animations_home_screen_sum"
+            app:title="@string/list_animations_home_screen"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_animation"/>
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/conversation">
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="admin_grp"
+            app:summary="@string/show_admin_group_icon_sum"
+            app:title="@string/show_admin_group_icon"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_admin"/>
+
+        <rikka.material.preference.MaterialSwitchPreference
+            android:summary="@string/new_context_menu_ui_sum"
+            app:key="floatingmenu"
+            app:title="@string/new_context_menu_ui"  
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_new_ui" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            android:defaultValue="true"
+            app:key="animation_emojis"
+            app:summary="@string/animation_emojis_sum"
+            app:title="@string/animation_emojis" 
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_emoji" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="bubble_color"
+            app:summary="@string/change_blubble_color_sum"
+            app:title="@string/change_bubble_colors"
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_bubble_color" />
+
+        <com.jaredrummler.android.colorpicker.ColorPreferenceCompat
+            app:cpv_showAlphaSlider="true"
+            app:dependency="bubble_color"
+            app:key="bubble_left"
+            app:summary="@string/default_color"
+            app:title="@string/bubble_left"
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_bubble_left" />
+
+        <com.jaredrummler.android.colorpicker.ColorPreferenceCompat
+            app:cpv_showAlphaSlider="true"
+            app:dependency="bubble_color"
+            app:key="bubble_right"
+            app:summary="@string/default_color"
+            app:title="@string/bubble_right"
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_bubble_right" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/home_screen">
+
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="menuwicon"
+            app:summary="@string/menuwicon_sum"
+            app:title="@string/menuwicon" 
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_menuwicon"/>
+
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="novaconfig"
+            app:summary="@string/novaconfig_sum"
+            app:title="@string/novaconfig"
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_new_setting" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/status">
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="igstatus"
+            app:summary="@string/igstatus_on_home_screen_sum"
+            app:title="@string/igstatus_on_home_screen"
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_instagram" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="channels"
+            app:summary="@string/disable_channels_sum"
+            app:title="@string/disable_channels" 
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_disable"/>
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="removechannel_rec"
+            app:summary="@string/remove_channel_recomendations_sum"
+            app:title="@string/remove_channel_recomendations"
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_remove" />
+
+        <ListPreference
+            android:defaultValue="0"
+            android:entries="@array/status_style_entries"
+            android:entryValues="@array/status_style_values"
+            app:key="status_style"
+            app:summary="@string/style_of_stories_status_sum"
+            app:title="@string/style_of_stories_status"
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_status_style" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="oldstatus"
+            app:summary="@string/old_statuses_sum"
+            app:title="@string/old_statuses"
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_old" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="statuscomposer"
+            app:summary="@string/custom_colors_for_text_status_sum"
+            app:title="@string/custom_colors_for_text_status"
+            app:iconSpaceReserved="true" 
+            android:icon="@drawable/wz_text_status_color" />
+    </PreferenceCategory>
+
+</PreferenceScreen>

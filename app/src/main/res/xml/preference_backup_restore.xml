@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:title="@string/title_backup_restore">
+
+    <PreferenceCategory
+        android:key="cat_controls"
+        android:title="@string/br_controls_title"/>
+
+    <CheckBoxPreference
+        android:key="pref_include_media"
+        android:title="@string/br_include_media_title"
+        android:summary="@string/br_include_media_summary"
+        android:defaultValue="false" />
+
+    <Preference
+        android:key="pref_backup_now"
+        android:title="@string/br_backup_now_title"
+        android:summary="@string/br_backup_now_summary" />
+
+    <rikka.material.preference.MaterialSwitchPreference
+        android:key="pref_restore_mode"
+        android:title="@string/br_restore_mode_title"
+        android:summary="@string/br_restore_mode_summary"
+        android:defaultValue="false" 
+        app:iconSpaceReserved="true"
+        android:icon="@drawable/wz_backup" />  
+
+    <PreferenceCategory
+        android:key="cat_backups"
+        android:title="@string/br_backups_title" />
+
+</PreferenceScreen>

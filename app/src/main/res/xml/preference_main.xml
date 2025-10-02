@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+                xmlns:app="http://schemas.android.com/apk/res-auto"
+                android:title="@string/title_main">
+
+    <Preference
+        android:key="nav_status_prefs"
+        android:title="@string/prefs_go_status"
+        android:summary="@string/prefs_go_status_sum"
+        app:iconSpaceReserved="true"
+        android:icon="@drawable/wz_status_enabled" />            
+
+    <Preference
+        android:key="nav_privacy_prefs"
+        android:title="@string/prefs_go_privacy"
+        android:summary="@string/prefs_go_privacy_sum"
+        app:iconSpaceReserved="true"
+        android:icon="@drawable/wz_privacy" />  
+
+    <PreferenceCategory
+        android:key="cat_navigation"
+        android:title="@string/prefs_category_navigation">    
+
+        <Preference
+            android:key="nav_home_prefs"
+            app:title="@string/home_screen"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/wz_home" />
+
+        <Preference
+            android:key="nav_conv_prefs"
+            app:title="@string/conversation"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/wz_conversation" />
+
+        <Preference
+            android:key="nav_general_prefs"
+            app:title="@string/general"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/wz_general" />
+    </PreferenceCategory>              
+ 
+    <PreferenceCategory
+        android:key="cat_media"
+        android:title="@string/prefs_category_media_theme">         
+
+        <Preference
+            android:key="nav_media_prefs"
+            android:title="@string/prefs_go_media"
+            android:summary="@string/prefs_go_media_sum"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/wz_media" />
+
+        <Preference
+            android:key="nav_customization_prefs"
+            android:title="@string/prefs_go_custom"
+            android:summary="@string/prefs_go_custom_sum"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/wz_theme" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="cat_media"
+        android:title="@string/prefs_category_protect_data">         
+
+        <Preference
+            android:key="nav_imp_exp_prefs"
+            android:title="@string/prefs_imp_exp_title"
+            android:summary="@string/prefs_imp_exp_summary"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/wz_imp_exp" />
+
+        <Preference
+            android:key="nav_backup_restore"
+            android:title="@string/prefs_backup_title"
+            android:summary="@string/prefs_backup_summary"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/wz_backup" />
+
+    </PreferenceCategory>    
+
+    <PreferenceCategory
+        android:key="cat_info"
+        android:title="@string/prefs_category_info" />
+
+        <Preference
+            android:key="nav_about"
+            android:title="@string/prefs_about_title"
+            android:summary="@string/prefs_about_summary"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/wz_about" />
+
+</PreferenceScreen>

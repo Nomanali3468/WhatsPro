@@ -1,0 +1,18 @@
+package com.wizdom13.boostify.ui.fragments;
+
+import android.os.Bundle;
+
+import androidx.annotation.Nullable;
+
+import com.wizdom13.boostify.R;
+import com.wizdom13.boostify.ui.fragments.base.BasePreferenceFragment;
+
+public class HomeFragment extends BasePreferenceFragment {
+
+    @Override
+    public void onCreatePreferences(@Nullable Bundle savedInstanceState, @Nullable String rootKey) {
+        setPreferencesFromResource(R.xml.preference_home, rootKey);
+        setDisplayHomeAsUpEnabled(true);
+        refreshToolbarTitle();
+    }
+}

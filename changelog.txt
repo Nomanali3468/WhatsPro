@@ -1,0 +1,11 @@
+🚀 *Boostify* & *Boostify Business*
+Version 0.92.4 Beta
+
+*Notable Features:*
+✔️*Link Safety:* Adds a protective check to links, showing a risk summary and options to Open, Copy, Share, or Block, while also *stripping tracking parameters* and *warning of suspicion*, all *before* handing off to the browser.
+✔️*Send Later:* Long press the send button schedule messages to be sent at any time in the future. (Now only text and emojis are supported). You can also manage the queue of scheduled messages.
+
+*Updates*
+Green, Orange, and Red colors now indicate the status of features.
+Added a *Disable Expiration* feature
+Added an *Update Guard* feature (may have bugs).

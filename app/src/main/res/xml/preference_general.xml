@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:title="@string/general">
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/general">
+
+        <ListPreference
+            app:entries="@array/thememode_entries"
+            app:entryValues="@array/thememode_values"
+            app:key="thememode"
+            app:summary="%s"
+            app:title="@string/theme_mode"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/ri_moon_clear_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="update_check"
+            app:defaultValue="true"
+            app:summary="@string/update_check_sum"
+            app:title="@string/update_check"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/ri_system_update_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="lite_mode"
+            app:summary="@string/lite_mode_sum"
+            app:title="@string/lite_mode"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/ri_bolt_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="force_english"
+            app:title="@string/force_english"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/wz_english" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:defaultValue="true"
+            app:key="enablelogs"
+            app:title="@string/verbose_logs"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/ri_bug_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:defaultValue="false"
+            app:key="bypass_version_check"
+            app:summary="@string/disable_version_check_sum"
+            app:title="@string/disable_version_check"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/ri_shield_keyhole_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            android:summary="@string/bootloader_spoofer_sum"
+            android:title="@string/bootloader_spoofer"
+            app:key="bootloader_spoofer"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/ri_cpu_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            android:summary="@string/bootloader_spoofer_sum"
+            android:title="Enable Custom KeyBox"
+            app:key="bootloader_spoofer_custom"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/ri_sliders_2_line" />
+
+        <com.wizdom13.boostify.preference.FileReaderPreference
+            android:key="bootloader_spoofer_xml"
+            android:dependency="bootloader_spoofer_custom"
+            android:title="Use Custom keybox.xml file"
+            android:summary="No file selected"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/ri_folder_open_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="ampm"
+            app:title="@string/ampm"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/ri_time_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="segundos"
+            app:summary="@string/segundosnahora_sum"
+            app:title="@string/segundosnahora"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/ri_timer_line" />
+
+        <EditTextPreference
+            app:iconSpaceReserved="true"
+            app:key="secondstotime"
+            app:summary="@string/textonahora_sum"
+            app:title="@string/textonahora"
+            android:icon="@drawable/ri_edit_2_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="tasker"
+            app:summary="@string/enable_tasker_automation_sum"
+            app:title="@string/enable_tasker_automation"
+            app:defaultValue="false"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/ri_task_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            android:key="pref_enable_send_later"
+            android:title="@string/pref_send_later_title"
+            android:summary="@string/pref_send_later_summary"
+            android:defaultValue="false"
+            android:dependency="tasker"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/wz_sendlater" />
+
+        <Preference
+            android:key="pref_send_later_queue"
+            android:title="@string/pref_send_later_queue_title"
+            android:summary="@string/pref_send_later_queue_summary"
+            android:dependency="tasker"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/wz_scheduled" />
+    </PreferenceCategory>
+
+    <!-- Update & Expiration Guard -->
+    <PreferenceCategory
+        android:key="pref_cat_update_expiration_guard"
+        android:title="@string/pref_cat_update_expiration_guard_title"
+        app:summary="@string/pref_cat_update_expiration_guard_summary"
+        app:iconSpaceReserved="false">
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="disable_whatsapp_expiration"
+            android:title="@string/pref_disable_expiration_title"
+            android:summary="@string/pref_disable_expiration_summary"
+            app:defaultValue="false"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/ri_timer_line" />        
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="block_updates_whatsapp"
+            android:title="@string/pref_block_updates_whatsapp_title"
+            android:summary="@string/pref_block_updates_whatsapp_summary"
+            app:defaultValue="true"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/ri_shield_keyhole_line" />
+
+        <rikka.material.preference.MaterialSwitchPreference
+            app:key="block_updates_whatsapp_business"
+            android:title="@string/pref_block_updates_whatsapp_business_title"
+            android:summary="@string/pref_block_updates_whatsapp_business_summary"
+            app:defaultValue="true"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/ri_shield_keyhole_line" />
+
+        <androidx.preference.EditTextPreference
+            android:key="block_updates_extra_packages"
+            android:title="@string/pref_block_updates_extra_packages_title"
+            android:summary="@string/pref_block_updates_extra_packages_summary"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/ri_edit_2_line" />
+
+        <androidx.preference.Preference
+            android:key="update_guard_info"
+            android:title="@string/pref_update_guard_info_title"
+            android:summary="@string/pref_update_guard_info_summary"
+            app:iconSpaceReserved="true"
+            android:icon="@drawable/ri_system_update_line" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

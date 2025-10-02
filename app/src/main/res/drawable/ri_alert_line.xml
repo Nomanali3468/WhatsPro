@@ -1,0 +1,10 @@
+﻿<vector android:tint="?attr/colorOnSurfaceVariant" xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="@dimen/pref_icon_size"
+    android:height="@dimen/pref_icon_size"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M12.87 3l9.52 16.5a1 1 0 0 1-0.86 1.5H2.47a1 1 0 0 1-0.86-1.5L11.13 3a1 1 0 0 1 1.74 0m-8.66 16h15.58L12 5.5zM11 16h2v2h-2z m0-7h2v5h-2z"/>
+</vector>
+

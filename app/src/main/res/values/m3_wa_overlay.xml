@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Inherit the canonical PreferenceThemeOverlay (M3-capable), then customize -->
+    <style name="ThemeOverlay.Wa.Preference" parent="PreferenceThemeOverlay">
+        <item name="preferenceStyle">@style/Preference.Wa</item>
+        <item name="preferenceCategoryStyle">@style/PreferenceCategory.Wa</item>
+        <item name="switchPreferenceCompatStyle">@style/SwitchPreference.Wa</item>
+        <item name="checkBoxPreferenceStyle">@style/CheckBoxPreference.Wa</item>
+        <item name="dialogPreferenceStyle">@style/DialogPreference.Wa</item>
+        <item name="seekBarPreferenceStyle">@style/SeekBarPreference.Wa</item>
+        <!-- We'll tint SwitchCompat explicitly, so we do NOT set materialSwitchStyle here -->
+        <item name="switchStyle">@style/Widget.Wa.SwitchCompat</item>
+    </style>
+
+    <!-- Dense rows, no left icon gutter; colors come from M3 tokens -->
+    <style name="Preference.Wa" parent="Preference">
+        <item name="iconSpaceReserved">false</item>
+        <item name="allowDividerAbove">false</item>
+        <item name="allowDividerBelow">true</item>
+        <item name="android:singleLineTitle">false</item>
+    </style>
+
+    <!-- Category title in brand green — use a safe parent -->
+    <style name="PreferenceCategory.Wa" parent="Preference">
+        <item name="titleTextColor">?attr/colorPrimary</item>
+    </style>
+
+    <style name="SwitchPreference.Wa" parent="Preference">
+        <item name="iconSpaceReserved">false</item>
+    </style>
+
+    <style name="CheckBoxPreference.Wa" parent="Preference">
+        <item name="iconSpaceReserved">false</item>
+    </style>
+
+    <style name="DialogPreference.Wa" parent="Preference">
+        <item name="iconSpaceReserved">false</item>
+    </style>
+
+    <style name="SeekBarPreference.Wa" parent="Preference">
+        <item name="iconSpaceReserved">false</item>
+    </style>
+
+    <!-- Explicit tints for SwitchCompat (reliable on all setups) -->
+    <style name="Widget.Wa.SwitchCompat" parent="Widget.AppCompat.CompoundButton.Switch">
+        <item name="thumbTint">@color/switch_thumb_tint</item>
+        <item name="trackTint">@color/switch_track_tint</item>
+    </style>
+
+</resources>
